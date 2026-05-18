@@ -1,0 +1,1 @@
+# Redistribute jspdf.es.min.js from CDN
